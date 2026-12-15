@@ -12,11 +12,11 @@ You can also find more updates on my [blog](https://www.cedricbonhomme.org/blog)
 ### Recently on my blog
 
 <!-- blog starts -->
+* [My posts are now also on Gemini](https://www.cedricbonhomme.org/2026/12/14/posts-on-gemini/)
 * [I am now GNA 2015](https://www.cedricbonhomme.org/2026/12/08/i-am-gna-2015/)
 * [Say which AI wrote it](https://www.cedricbonhomme.org/2026/11/21/say-which-ai-wrote-it/)
 * [Keeping the Word "I": Moving Back to SourceHut](https://www.cedricbonhomme.org/2026/11/08/keeping-the-word-i/)
 * [Keeping My XSLT-Styled Feed Alive After Chrome Drops It](https://www.cedricbonhomme.org/2026/11/01/keeping-xslt-alive/)
-* [Newspipe 12.3.0 released](https://www.cedricbonhomme.org/2026/10/22/newspipe-12-3-0/)
 <!-- blog ends -->
 
 
