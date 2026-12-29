@@ -14,11 +14,11 @@ If you find a vulnerability in one of my projects, please read my [disclosure po
 ### Recently on my blog
 
 <!-- blog starts -->
-* [A Machine That Dances in Your Place](https://www.cedricbonhomme.org/2026/10/10/a-machine-that-dances-in-your-place/)
-* [Challenging Claude's creativity with IFS fractals and OCaml](https://www.cedricbonhomme.org/2026/07/27/challenging-claude-with-ifs-fractals/)
-* [Newspipe 12.1.0 released](https://www.cedricbonhomme.org/2026/06/28/newspipe-12-1-0/)
-* [I Ran My First Half Marathon](https://www.cedricbonhomme.org/2026/05/17/i-ran-my-first-half-marathon/)
-* [Alcohol-Free, and It's Actually Pretty Easy](https://www.cedricbonhomme.org/2026/05/10/alcohol-free/)
+* [A Year of AI Models in Our Commits, All of Them Proprietary](https://www.cedricbonhomme.org/2026/12/23/a-year-of-ai-models-in-our-commits/)
+* [Newspipe 12.5.0 released](https://www.cedricbonhomme.org/2026/12/21/newspipe-12-5-0/)
+* [My posts are now also on Gemini](https://www.cedricbonhomme.org/2026/12/14/posts-on-gemini/)
+* [I am now GNA 2015](https://www.cedricbonhomme.org/2026/12/08/i-am-gna-2015/)
+* [Say which AI wrote it](https://www.cedricbonhomme.org/2026/11/21/say-which-ai-wrote-it/)
 <!-- blog ends -->
 
 
