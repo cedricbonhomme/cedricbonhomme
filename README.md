@@ -1,14 +1,29 @@
 ## Hi there, I'm Cédric 👋
 
 I'm a computer scientist, intensely interested in computer security and privacy.
-I have been contributing to open source projects for more than 20 years.
-You can read more [about me](https://www.cedricbonhomme.org/about).
+I work at [CIRCL](https://www.circl.lu), the Computer Incident Response Center Luxembourg,
+and have been contributing to open source projects for more than 20 years.
+My favorite programming languages are Python and OCaml.
 
-Some of the notable projects I have contributed to are listed [here](https://www.cedricbonhomme.org/software).
+[About me](https://www.cedricbonhomme.org/about) ·
+[Blog](https://www.cedricbonhomme.org/blog) ·
+[Publications](https://www.cedricbonhomme.org/publications) ·
+[SourceHut](https://sr.ht/~cedric) ·
+[Fosstodon](https://fosstodon.org/@cedric) ·
+[CIRCL Mastodon](https://social.circl.lu/@cedric)
 
-You can also find more updates on my [blog](https://www.cedricbonhomme.org/blog).
 
-If you find a vulnerability in one of my projects, please read my [disclosure policy](https://www.cedricbonhomme.org/disclosures/).
+### Projects
+
+* [Newspipe](https://sr.ht/~cedric/newspipe): a self-hosted web news aggregator
+* [Stegano](https://github.com/cedricbonhomme/Stegano): a pure Python steganography module
+* [IP-Link](https://sr.ht/~cedric/ip-link): see who talks to whom in a network capture
+* [pyHIDS](https://github.com/cedricbonhomme/pyHIDS): a host-based intrusion detection system
+* [Iterated Function Systems](https://github.com/cedricbonhomme/iterated-function-systems): fractals with OCaml
+
+I also contribute to [Vulnerability-Lookup](https://github.com/vulnerability-lookup/vulnerability-lookup),
+[GCVE](https://github.com/gcve-eu/gcve) and [MONARC](https://github.com/monarc-project/MonarcAppFO).
+More projects are listed [on my website](https://www.cedricbonhomme.org/software).
 
 
 ### Recently on my blog
@@ -22,14 +37,19 @@ If you find a vulnerability in one of my projects, please read my [disclosure po
 <!-- blog ends -->
 
 
-I am on [Fosstodon](https://fosstodon.org/@cedric) and on the
-[CIRCL Mastodon instance](https://social.circl.lu/@cedric).
+### Security
+
+If you find a vulnerability in one of my projects, please read my
+[vulnerability disclosures page](https://www.cedricbonhomme.org/disclosures/).
 
 
 ### Donations
 
-If you wish and if you like my work, you can donate via [GitHub Sponsors](https://github.com/sponsors/cedricbonhomme)
-or with Bitcoin to this address:  
+If you like my work, you can support it via [GitHub Sponsors](https://github.com/sponsors/cedricbonhomme),
+[Liberapay](https://liberapay.com/cedricbonhomme) or with Bitcoin:
+
+```
 bc1q56u6sj7cvlwu58v5lemljcvkh7v2gc3tv8mj0e
+```
 
 Thank you!
