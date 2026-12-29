@@ -8,6 +8,8 @@ Some of the notable projects I have contributed to are listed [here](https://www
 
 You can also find more updates on my [blog](https://www.cedricbonhomme.org/blog).
 
+If you find a vulnerability in one of my projects, please read my [disclosure policy](https://www.cedricbonhomme.org/disclosures/).
+
 
 ### Recently on my blog
 
