@@ -10,7 +10,7 @@ My favorite programming languages are Python and OCaml.
 [Publications](https://www.cedricbonhomme.org/publications) ·
 [SourceHut](https://sr.ht/~cedric) ·
 [Fosstodon](https://fosstodon.org/@cedric) ·
-[CIRCL Mastodon](https://social.circl.lu/@cedric)
+[Photography](https://pixelfed.social/@cedric)
 
 
 ### Projects
@@ -19,10 +19,10 @@ My favorite programming languages are Python and OCaml.
 * [Stegano](https://github.com/cedricbonhomme/Stegano): a pure Python steganography module
 * [IP-Link](https://sr.ht/~cedric/ip-link): see who talks to whom in a network capture
 * [pyHIDS](https://github.com/cedricbonhomme/pyHIDS): a host-based intrusion detection system
-* [Iterated Function Systems](https://github.com/cedricbonhomme/iterated-function-systems): fractals with OCaml
+* [Iterated Function Systems](https://git.sr.ht/~cedric/iterated-function-systems): fractals with OCaml
 
-I also contribute to [Vulnerability-Lookup](https://github.com/vulnerability-lookup/vulnerability-lookup),
-[GCVE](https://github.com/gcve-eu/gcve) and [MONARC](https://github.com/monarc-project/MonarcAppFO).
+I also contribute to [Vulnerability-Lookup](https://github.com/vulnerability-lookup/vulnerability-lookup)
+and [GCVE](https://github.com/gcve-eu/gcve).
 More projects are listed [on my website](https://www.cedricbonhomme.org/software).
 
 
