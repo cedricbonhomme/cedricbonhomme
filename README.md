@@ -16,7 +16,7 @@ My favorite programming languages are Python and OCaml.
 ### Projects
 
 * [Newspipe](https://sr.ht/~cedric/newspipe): a self-hosted web news aggregator
-* [Stegano](https://github.com/cedricbonhomme/Stegano): a pure Python steganography module
+* [Stegano](https://sr.ht/~cedric/stegano): a pure Python steganography module
 * [IP-Link](https://sr.ht/~cedric/ip-link): see who talks to whom in a network capture
 * [pyHIDS](https://github.com/cedricbonhomme/pyHIDS): a host-based intrusion detection system
 * [Iterated Function Systems](https://git.sr.ht/~cedric/iterated-function-systems): fractals with OCaml
