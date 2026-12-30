@@ -21,6 +21,9 @@ My favorite programming languages are Python and OCaml.
 * [pyHIDS](https://github.com/cedricbonhomme/pyHIDS): a host-based intrusion detection system
 * [Iterated Function Systems](https://git.sr.ht/~cedric/iterated-function-systems): fractals with OCaml
 
+I am moving my personal projects from GitHub to [SourceHut](https://sr.ht/~cedric),
+a more open platform that is itself free software.
+
 I also contribute to [Vulnerability-Lookup](https://github.com/vulnerability-lookup/vulnerability-lookup)
 and [GCVE](https://github.com/gcve-eu/gcve).
 More projects are listed [on my website](https://www.cedricbonhomme.org/software).
