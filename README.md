@@ -32,11 +32,11 @@ More projects are listed [on my website](https://www.cedricbonhomme.org/software
 ### Recently on my blog
 
 <!-- blog starts -->
+* [My 2026 Year in Sport](https://www.cedricbonhomme.org/2027/01/01/my-2026-year-in-sport/)
 * [Should I Self-Host My Forge?](https://www.cedricbonhomme.org/2026/12/31/should-i-self-host-my-forge/)
 * [Eight security advisories for Newspipe](https://www.cedricbonhomme.org/2026/12/29/eight-advisories-for-newspipe/)
 * [A Year of AI Models in Our Commits, All of Them Proprietary](https://www.cedricbonhomme.org/2026/12/23/a-year-of-ai-models-in-our-commits/)
 * [Newspipe 12.5.0 released](https://www.cedricbonhomme.org/2026/12/21/newspipe-12-5-0/)
-* [My posts are now also on Gemini](https://www.cedricbonhomme.org/2026/12/14/posts-on-gemini/)
 <!-- blog ends -->
 
 
